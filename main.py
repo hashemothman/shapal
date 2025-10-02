@@ -74,3 +74,4 @@ for i, img_path in enumerate(selected_images, 1):
 
 print(f"All selected images saved in: {SAVE_DIR}")
 
+# kghdfgo'hg'fh'fg
